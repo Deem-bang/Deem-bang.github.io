@@ -1,6 +1,8 @@
 # Portfolio site
 
-A fast, responsive, zero-dependency personal portfolio built with plain HTML, CSS and JavaScript. It is ready to publish on **GitHub Pages** (free hosting with HTTPS).
+A fast, responsive, zero-dependency personal portfolio built with plain HTML, CSS and JavaScript.
+
+**Live site:** https://deem-bang.github.io/ — hosted on GitHub Pages with HTTPS, deployed from the `main` branch of `Deem-bang/Deem-bang.github.io`.
 
 ---
 
@@ -41,7 +43,7 @@ Checklist of things to replace:
 - [ ] Projects — titles, descriptions, tags, detail text and "Live"/"GitHub" URLs
 - [ ] Experience entries
 - [ ] Contact email (`hello@example.com` appears in **both** `index.html` and `assets/js/main.js` — update both)
-- [ ] `og:image` — add a 1200×630 preview image at `assets/images/og-preview.png`
+- [ ] Social preview — add an `og:image` meta tag pointing at a 1200×630 image if you want rich link previews
 - [ ] Footer copyright name
 
 Optional: change the accent colours at the top of `assets/css/style.css` under `:root` and `html[data-theme="light"]`.
@@ -138,6 +140,7 @@ Just use the free `https://your-username.github.io` address — it looks perfect
 | Site shows 404 | Pages source must be **main / (root)**; make sure `index.html` is at the repo root, not inside a subfolder. |
 | Styles missing | Confirm the `assets` folder was uploaded with its structure intact. |
 | Changes not showing | Hard-refresh (`Ctrl+F5`); GitHub Pages can cache for a few minutes. |
+| Styles missing after a web upload | GitHub's uploader flattens folders. Keep `style.css` and `main.js` at the repository root and reference them as `href="style.css"` / `src="main.js"`. |
 | Custom domain shows 404 | DNS not propagated yet, or the `CNAME` file content doesn't exactly match the domain entered in Pages settings. |
 | HTTPS unavailable | Wait for DNS to fully propagate, then retry "Enforce HTTPS". |
 | Contact form does nothing | It opens your mail app. Set a default mail client, or replace the form action with a service like Formspree if you want server-side email. |
@@ -152,9 +155,9 @@ Just use the free `https://your-username.github.io` address — it looks perfect
 ├── 404.html                # Custom not-found page
 ├── README.md               # This guide
 ├── robots.txt              # Search engine instructions
-├── .nojekyll               # Tells GitHub Pages not to run Jekyll
 ├── CNAME.example           # Template for custom domain setup
-└── assets
-    ├── css/style.css       # All styling and theme colours
-    └── js/main.js          # Interactions + contact email address
+├── style.css               # All styling and theme colours
+└── main.js                 # Interactions + contact email address
 ```
+
+The local working copy keeps the same flat structure so it matches what is deployed — open `index.html` directly in a browser to preview changes.
