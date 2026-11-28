@@ -1,0 +1,12 @@
+# This is a TEMPLATE, not an active configuration file.
+#
+# When you buy a custom domain, GitHub Pages will create a real file named
+# exactly "CNAME" in your repository containing one line, for example:
+#
+#   www.yourdomain.com
+#
+# Rename this file to "CNAME" and replace the example above ONLY when you
+# are ready, and make sure the same address is entered in
+# Settings > Pages > Custom domain.
+#
+# Leaving this file as "CNAME.example" is safe — GitHub Pages ignores it.

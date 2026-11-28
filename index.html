@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ============================================================
+       SEO / SOCIAL META — update these with your own details
+       ============================================================ -->
+  <title>Your Name — Front-End Developer &amp; Creative Technologist</title>
+  <meta name="description" content="Portfolio of Your Name — front-end developer and creative technologist building fast, accessible, and beautifully crafted web experiences.">
+  <meta name="keywords" content="portfolio, front-end developer, web developer, designer, Your Name">
+  <meta name="author" content="Your Name">
+  <meta name="theme-color" content="#0b1020" id="themeColorMeta">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Your Name — Front-End Developer">
+  <meta property="og:description" content="I build fast, accessible, and beautifully crafted web experiences.">
+  <meta property="og:url" content="https://your-username.github.io/your-repo/">
+  <meta property="og:image" content="https://your-username.github.io/your-repo/assets/images/og-preview.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Your Name — Front-End Developer">
+  <meta name="twitter:description" content="I build fast, accessible, and beautifully crafted web experiences.">
+
+  <!-- Inline SVG favicon (no extra file needed) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230b1020'/%3E%3Ctext x='50' y='62' font-family='Arial,sans-serif' font-size='44' font-weight='700' fill='%237dd3fc' text-anchor='middle'%3EYN%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ========================= HEADER ========================= -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Your Name — back to top">
+        <span class="logo-mark" aria-hidden="true">YN</span>
+        <span class="logo-text">Your<span>Name</span></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a class="btn btn-primary btn-sm nav-cta" href="#contact">Let's talk</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ========================= HERO ========================= -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid-lines"></div>
+        <div class="blob blob-one"></div>
+        <div class="blob blob-two"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for new projects
+          </p>
+
+          <h1 class="hero-title reveal" id="heroTitle">
+            Hi, I'm <span class="gradient-text">Your Name</span>.<br>
+            I craft digital things<br>
+            that <span class="underline-swoosh">feel right.</span>
+          </h1>
+
+          <p class="hero-subtitle reveal">
+            I'm a <span class="typed-wrap"><strong id="typedText">front-end developer</strong><span class="typed-caret" aria-hidden="true"></span></span>
+            who cares about the details — from pixel-perfect interfaces to the code underneath.
+          </p>
+
+          <p class="hero-description reveal">
+            I turn ideas into fast, accessible, and genuinely enjoyable web experiences.
+            Based somewhere with good coffee, working with people everywhere.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#projects">
+              View my work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+            </a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+
+          <div class="hero-socials reveal" aria-label="Social links">
+            <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.55v-2.18c-3.2.7-3.88-1.37-3.88-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.8.55A11.5 11.5 0 0 0 12 .5z"></path></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 2H3.55C2.7 2 2 2.69 2 3.54v16.92c0 .85.7 1.54 1.55 1.54h16.9c.85 0 1.55-.69 1.55-1.54V3.54c0-.85-.7-1.54-1.55-1.54zM8.06 18.75H5.03V9.2h3.03v9.55zM6.54 7.86a1.76 1.76 0 1 1 0-3.52 1.76 1.76 0 0 1 0 3.52zm12.21 10.89h-3.02V14c0-1.13-.02-2.59-1.58-2.59-1.58 0-1.82 1.23-1.82 2.51v4.83H9.3V9.2h2.9v1.3h.04c.4-.76 1.39-1.56 2.86-1.56 3.06 0 3.62 2.01 3.62 4.63v5.18z"></path></svg>
+            </a>
+            <a href="https://x.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" title="X">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.24 2H21.5l-7.13 8.15L22.75 22h-6.56l-5.14-6.72L4.95 22H1.68l7.62-8.71L1.25 2h6.72l4.65 6.14L18.24 2zm-1.13 18h1.82L7.02 3.9H5.07L17.11 20z"></path></svg>
+            </a>
+            <a href="mailto:hello@example.com" aria-label="Email" title="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"></rect><path d="m2 7 10 6 10-6"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="visual-orbit"></div>
+          <div class="avatar-card">
+            <div class="avatar-inner">
+              <span class="avatar-initials">YN</span>
+              <span class="avatar-spark spark-a">✦</span>
+              <span class="avatar-spark spark-b">✳</span>
+            </div>
+            <div class="avatar-caption">
+              <span class="avatar-name">Your Name</span>
+              <span class="avatar-role">Creative Developer</span>
+            </div>
+          </div>
+          <div class="float-card float-top">
+            <span class="float-icon">⚡</span>
+            <div><strong>Fast by default</strong><small>99+ Lighthouse scores</small></div>
+          </div>
+          <div class="float-card float-bottom">
+            <span class="float-icon float-icon-green">✳</span>
+            <div><strong>5+ years</strong><small>Building for the web</small></div>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#about" aria-label="Scroll to about section">
+        <span>Scroll to explore</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ========================= ABOUT ========================= -->
+    <section class="section" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-number">01 / About</span>
+          <h2 id="aboutTitle">A little bit <span class="gradient-text">about me</span></h2>
+          <p>Here's the short version. The long one involves a lot of coffee and tabs.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p class="lead">
+              I'm a developer and designer who believes the best digital experiences
+              feel effortless — because someone sweated over every detail.
+            </p>
+            <p>
+              For the past 5+ years I've helped startups, agencies, and small teams
+              bring their ideas to life. I work across the stack, but my happy place
+              is the space between design and engineering: thoughtful interaction,
+              clean architecture, and performance that holds up in the real world.
+            </p>
+            <p>
+              When I'm not shipping, you'll find me exploring new tools, writing about
+              what I learn, or trying to perfect a pour-over.
+            </p>
+            <a class="text-link" href="#contact">
+              Let's work together
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+            </a>
+          </div>
+
+          <div class="about-card reveal">
+            <div class="about-card-top">
+              <div class="mini-avatar" aria-hidden="true">YN</div>
+              <div>
+                <strong>Your Name</strong>
+                <span>Creative Developer</span>
+              </div>
+            </div>
+            <ul class="info-list">
+              <li><span>Location</span><strong>Somewhere, Earth 🌍</strong></li>
+              <li><span>Experience</span><strong>5+ years</strong></li>
+              <li><span>Focus</span><strong>Front-end &amp; UX</strong></li>
+              <li><span>Languages</span><strong>English, Deutsch</strong></li>
+              <li><span>Availability</span><strong class="available"><i></i> Open to work</strong></li>
+            </ul>
+            <a class="btn btn-outline btn-block" href="#" id="cvDownload" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"></path></svg>
+              Download résumé
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= SKILLS ========================= -->
+    <section class="section section-alt" id="skills" aria-labelledby="skillsTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-number">02 / Toolkit</span>
+          <h2 id="skillsTitle">Things I'm <span class="gradient-text">good at</span></h2>
+          <p>A blend of design sensibility and solid engineering fundamentals.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon">◈</div>
+            <h3>Front-end</h3>
+            <p>The craft of building interfaces people love to use.</p>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Accessibility</span>
+            </div>
+            <div class="skill-bar"><span style="--level: 95%"></span></div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon skill-icon-purple">✦</div>
+            <h3>Design</h3>
+            <p>Turning rough ideas into clear, cohesive visual systems.</p>
+            <div class="tags">
+              <span>Figma</span><span>Design systems</span><span>Prototyping</span><span>Typography</span><span>Motion</span>
+            </div>
+            <div class="skill-bar"><span style="--level: 82%"></span></div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon skill-icon-green">⬡</div>
+            <h3>Back-end &amp; tools</h3>
+            <p>The plumbing that makes everything else possible.</p>
+            <div class="tags">
+              <span>Node.js</span><span>Python</span><span>PostgreSQL</span><span>Git</span><span>CI/CD</span><span>APIs</span>
+            </div>
+            <div class="skill-bar"><span style="--level: 74%"></span></div>
+          </article>
+        </div>
+
+        <div class="tools-strip reveal" aria-label="Technologies I work with">
+          <span>Also comfortable with</span>
+          <div class="tools-marquee">
+            <div class="tools-track">
+              <span>Vue</span><span>Svelte</span><span>Tailwind</span><span>GraphQL</span><span>Docker</span><span>Vercel</span><span>Netlify</span><span>Storybook</span><span>Jest</span><span>Playwright</span>
+              <span aria-hidden="true">Vue</span><span aria-hidden="true">Svelte</span><span aria-hidden="true">Tailwind</span><span aria-hidden="true">GraphQL</span><span aria-hidden="true">Docker</span><span aria-hidden="true">Vercel</span><span aria-hidden="true">Netlify</span><span aria-hidden="true">Storybook</span><span aria-hidden="true">Jest</span><span aria-hidden="true">Playwright</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= PROJECTS ========================= -->
+    <section class="section" id="projects" aria-labelledby="projectsTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-number">03 / Work</span>
+          <h2 id="projectsTitle">Selected <span class="gradient-text">projects</span></h2>
+          <p>A few things I've built. Click a card for the story behind it.</p>
+        </div>
+
+        <div class="project-filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All <span>4</span></button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web apps <span>2</span></button>
+          <button class="filter-btn" type="button" data-filter="design" aria-pressed="false">Design <span>1</span></button>
+          <button class="filter-btn" type="button" data-filter="open" aria-pressed="false">Open source <span>1</span></button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+
+          <article class="project-card reveal" data-category="web">
+            <div class="project-thumb thumb-one">
+              <span class="thumb-label">FEATURED</span>
+              <div class="thumb-art"><span>Nova</span></div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Web app</span><span>2025</span></div>
+              <h3>Nova Analytics</h3>
+              <p>A real-time dashboard that makes complex data feel simple and actionable.</p>
+              <div class="tags"><span>React</span><span>TypeScript</span><span>D3.js</span></div>
+              <div class="project-links">
+                <button class="link-btn" type="button" data-details="nova">View details <span>→</span></button>
+                <a href="#" target="_blank" rel="noopener noreferrer" aria-label="View Nova Analytics live site">Live <span>↗</span></a>
+              </div>
+            </div>
+            <div class="project-details" data-details-content="nova" hidden>
+              <h3>Nova Analytics</h3>
+              <p>Nova started as a side project to solve a problem I kept seeing: analytics tools that were powerful but exhausting to use. The goal was to surface the handful of numbers that actually matter, in real time, without a learning curve.</p>
+              <h4>What I did</h4>
+              <ul>
+                <li>Designed and built the entire front end from a blank Figma canvas.</li>
+                <li>Created a lightweight charting layer on top of D3 for consistent, accessible visuals.</li>
+                <li>Reduced initial load time from 4.1s to 1.2s with code splitting and smarter data fetching.</li>
+                <li>Added keyboard navigation and screen-reader support across all dashboards.</li>
+              </ul>
+              <h4>Outcome</h4>
+              <p>Tested with 200+ early users and shipped as the primary analytics interface for three small teams. Lighthouse performance: 98.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="design">
+            <div class="project-thumb thumb-two">
+              <div class="thumb-art"><span>Orbit</span></div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Design system</span><span>2024</span></div>
+              <h3>Orbit Design System</h3>
+              <p>A component library and visual language that scaled across five products.</p>
+              <div class="tags"><span>Figma</span><span>Storybook</span><span>CSS</span></div>
+              <div class="project-links">
+                <button class="link-btn" type="button" data-details="orbit">View details <span>→</span></button>
+                <a href="#" target="_blank" rel="noopener noreferrer" aria-label="View Orbit Design System">Live <span>↗</span></a>
+              </div>
+            </div>
+            <div class="project-details" data-details-content="orbit" hidden>
+              <h3>Orbit Design System</h3>
+              <p>Five products, five slightly different button styles, and a lot of duplicated CSS. Orbit brought everything back to one shared language — documented, tokenized, and actually pleasant to use.</p>
+              <h4>What I did</h4>
+              <ul>
+                <li>Audited existing UI across five products and identified 60+ inconsistencies.</li>
+                <li>Built a token system (color, spacing, type, motion) that maps directly to CSS variables.</li>
+                <li>Shipped 40+ documented components in Storybook with usage guidelines.</li>
+                <li>Ran workshops to help other teams adopt the system without slowing down.</li>
+              </ul>
+              <h4>Outcome</h4>
+              <p>New feature UI shipped roughly 30% faster, and visual bugs dropped significantly after rollout.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <div class="project-thumb thumb-three">
+              <div class="thumb-art"><span>Tandem</span></div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Web app</span><span>2023</span></div>
+              <h3>Tandem</h3>
+              <p>A calm collaborative workspace for small teams who prefer focus over noise.</p>
+              <div class="tags"><span>Next.js</span><span>PostgreSQL</span><span>WebSockets</span></div>
+              <div class="project-links">
+                <button class="link-btn" type="button" data-details="tandem">View details <span>→</span></button>
+                <a href="#" target="_blank" rel="noopener noreferrer" aria-label="View Tandem live site">Live <span>↗</span></a>
+              </div>
+            </div>
+            <div class="project-details" data-details-content="tandem" hidden>
+              <h3>Tandem</h3>
+              <p>Tandem is a lightweight alternative to the noisy all-in-one tools most teams end up using. It does three things well: shared notes, simple tasks, and presence — and nothing else.</p>
+              <h4>What I did</h4>
+              <ul>
+                <li>Built the app end to end with Next.js and a PostgreSQL back end.</li>
+                <li>Implemented conflict-free real-time editing with CRDTs.</li>
+                <li>Kept the entire app under 150 KB of initial JavaScript.</li>
+                <li>Designed a soft, low-contrast interface that's easy to use for hours.</li>
+              </ul>
+              <h4>Outcome</h4>
+              <p>Used daily by a handful of remote teams who wanted less tooling, not more.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="open">
+            <div class="project-thumb thumb-four">
+              <div class="thumb-art"><span>Quickstart</span></div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Open source</span><span>2022</span></div>
+              <h3>Quickstart</h3>
+              <p>A tiny CLI that scaffolds sensible, accessible projects in seconds.</p>
+              <div class="tags"><span>Node.js</span><span>CLI</span><span>DX</span></div>
+              <div class="project-links">
+                <button class="link-btn" type="button" data-details="quickstart">View details <span>→</span></button>
+                <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="View Quickstart on GitHub">GitHub <span>↗</span></a>
+              </div>
+            </div>
+            <div class="project-details" data-details-content="quickstart" hidden>
+              <h3>Quickstart</h3>
+              <p>A small command-line tool for people who are tired of copying the same boilerplate into every new project. One command gives you a working, accessible starting point with sensible defaults.</p>
+              <h4>What I did</h4>
+              <ul>
+                <li>Built the CLI in Node.js with a friendly interactive prompt flow.</li>
+                <li>Added templates for static sites, React apps, and Python utilities.</li>
+                <li>Wrote clear docs and examples so newcomers could contribute.</li>
+                <li>Published to npm and set up automated releases with GitHub Actions.</li>
+              </ul>
+              <h4>Outcome</h4>
+              <p>2,000+ downloads and a small but helpful community of contributors.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="projects-note reveal">
+          Want to see more? <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">Browse my GitHub <span>↗</span></a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ========================= EXPERIENCE ========================= -->
+    <section class="section section-alt" id="experience" aria-labelledby="experienceTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-number">04 / Journey</span>
+          <h2 id="experienceTitle">Where I've <span class="gradient-text">been</span></h2>
+          <p>A short timeline of the work that shaped me.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-date">2023 — Present</div>
+            <div class="timeline-content">
+              <h3>Senior Front-End Developer</h3>
+              <span class="timeline-place">Acme Studio · Remote</span>
+              <p>Leading front-end architecture for client projects, mentoring two developers, and turning design systems into production-ready code.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-date">2021 — 2023</div>
+            <div class="timeline-content">
+              <h3>Product Developer</h3>
+              <span class="timeline-place">Northwind Labs · Berlin</span>
+              <p>Built and shipped customer-facing features across the product, from early prototypes to polished releases.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-date">2019 — 2021</div>
+            <div class="timeline-content">
+              <h3>Web Developer</h3>
+              <span class="timeline-place">Freelance · Everywhere</span>
+              <p>Worked with small businesses and startups on websites, web apps, and the occasional very specific Python script.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-date">2018</div>
+            <div class="timeline-content">
+              <h3>Started building for the web</h3>
+              <span class="timeline-place">The beginning · Curiosity</span>
+              <p>One HTML tutorial turned into a career. Never looked back.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================= CONTACT ========================= -->
+    <section class="section contact-section" id="contact" aria-labelledby="contactTitle">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="container contact-grid">
+        <div class="contact-intro reveal">
+          <span class="section-number">05 / Contact</span>
+          <h2 id="contactTitle">Let's build <span class="gradient-text">something good</span></h2>
+          <p>Have a project in mind, a question, or just want to say hi? Drop me a message — I usually reply within a day or two.</p>
+
+          <div class="contact-details">
+            <a href="mailto:hello@example.com" class="contact-detail">
+              <span class="contact-detail-icon">✉</span>
+              <span><small>Email</small><strong id="emailText">hello@example.com</strong></span>
+              <button class="copy-btn" id="copyEmail" type="button" aria-label="Copy email address" title="Copy email">⧉</button>
+            </a>
+            <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer" class="contact-detail">
+              <span class="contact-detail-icon">in</span>
+              <span><small>LinkedIn</small><strong>@your-username</strong></span>
+              <span class="contact-arrow">↗</span>
+            </a>
+            <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="contact-detail">
+              <span class="contact-detail-icon">⌘</span>
+              <span><small>GitHub</small><strong>@your-username</strong></span>
+              <span class="contact-arrow">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" autocomplete="name" required>
+              <span class="field-error" data-error-for="name"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Your email</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" autocomplete="email" required>
+              <span class="field-error" data-error-for="email"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?">
+            <span class="field-error" data-error-for="subject"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me a little about your project..." required></textarea>
+            <span class="field-error" data-error-for="message"></span>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">
+            Send message
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"></path></svg>
+          </button>
+          <p class="form-note" id="formNote">This form opens your email app with the message ready to send — no data is stored anywhere.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="logo" href="#home" aria-label="Back to top">
+          <span class="logo-mark" aria-hidden="true">YN</span>
+          <span class="logo-text">Your<span>Name</span></span>
+        </a>
+        <p>Designed and built with care. © <span id="year">2026</span> Your Name.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#projects">Work</a>
+        <a href="#contact">Contact</a>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+  </button>
+
+  <!-- Project details modal -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+      </button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
